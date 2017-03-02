@@ -28,7 +28,7 @@ There are currently two different builds of the game that are being evaluated fo
 * Plants and ruins can be destroyed to create new paths through the level.
 * Crystals sometimes drop from enemies.
 
-## Future Features
+## Planned Features
 
 ### v5 Stats, Items, and Abilities
 * Level up by killing enemies to increase your stats.

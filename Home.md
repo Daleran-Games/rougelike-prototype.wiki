@@ -55,13 +55,13 @@ There are currently two different builds of the game that are being evaluated fo
 ## Reporting Bugs or Other Feedback
 If any bugs are encountered or if you have any feedback please report them on the roguelike-prototype depository's [issue tracker](https://github.com/Daleran-Games/rougelike-prototype/issues).
 
-1. Check the issue tracker to see if the bug you encountered or feedback is already tracked. If it is, add any new information if it is not already present.
+1. Check the issue tracker to see if the bug you encountered or feedback is already tracked. If it is, add any new information by clicking the issue, writing in the comment box, and clicking the comment button.
 
-2. Open a new issue and give it a title starting with the version number and a short description.
+2. Click the new issue button in the top right corner and give it a title starting with the version number (eg v4) and a short description.
 
 3. Select a label based on the category of bug or feedback.
 
-4. Select the milestone that corresponds with the version the bug or feedback was encountered on.
+4. Select the milestone that corresponds with the version the bug or feedback was encountered on. Don't worry about assignees.
 
 5. Fill out the issue with as much information as possible and attach screenshots if relevant. Then submit the issue and it will be tracked.
 

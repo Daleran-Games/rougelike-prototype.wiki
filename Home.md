@@ -40,6 +40,7 @@ There are currently two different builds of the game that are being evaluated fo
 * Tooltip system to view player and enemy stats.
 * Stats, abilities, and inventory panels
 * New player and enemy sprites
+* Enemy governed by simple finite state machine AI (patroling, chasing, attacking, running)
 * New enemy
 
 ### v6 World Builder

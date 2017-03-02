@@ -61,5 +61,7 @@ If any bugs are encountered or if you have any feedback please report them on th
 
 3. Select a label based on the category of bug or feedback.
 
-4. Fill out the issue with as much information as possible and attach screenshots if relevant. Then submit the issue and it will be tracked.
+4. Select the milestone that corresponds with the version the bug or feedback was encountered on.
+
+5. Fill out the issue with as much information as possible and attach screenshots if relevant. Then submit the issue and it will be tracked.
 

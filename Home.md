@@ -1,6 +1,17 @@
 # Roguelike Prototype  
-## Vision Statement
-A 2D rouge-like where you play a robot that assembles itself from parts. (I know rogue is misspelled, it's a placeholder name)
+## Vision
+
+### Vision Statement
+A science fiction roguelike where you play a robot that builds itself from scavenged components in an immersive setting.
+
+### Gameplay and Combat
+The gameplay is designed to feel tactical and strategic where the player has time to pause and think about their actions before carrying them out. It is also designed to implement basic survival features that will allow the player to make the decision on whether to fight or flee from enemies depending on the situation. The slow down mechanic in V4 is the primary mechanic that allows a twitch based twin stick game feel more tactical. The player should master how to use their skills and equipment to position for the best attacks instead of responding with quick reflexes.
+
+### The World and Setting
+
+The setting takes place in a primitive but sentient robot culture devoid of any significant biological life. Whoever created the robots are gone and the robots are left to fend for themselves. While sentient, the robots do not possess the knowledge or skill to create new robots or even how to program them. All robots are assembled from older used components that litter the world and loaded with cached software they do not understand. This should drive the player to always scavenge for new parts and make it feel as though they are always falling apart and in need of something bigger and better.
+
+
 ## Current Build
 There are currently two different builds of the game that are being evaluated for further iterations. The first is a traditional turn based rouge-like where the world moves when you do. This is the easiest to iterate on and balance due to the simpler rule set. The second is a free moving action RPG style where time slows when you stop moving. 
 
@@ -47,10 +58,15 @@ There are currently two different builds of the game that are being evaluated fo
 * Hub city with a simple shop and a few NPCs
 * Basic dialog (no branching dialog yet)
 * New map generation algorithm that links several different types of rooms together
-* Boss room at the end of a dungeon run that grants a lot of expeirence and a good item
-* Palette switching which will add more varied landscapes with the same pallete
+* Boss room at the end of a dungeon run that grants a lot of experience and a good item
+* Palette switching which will add more varied landscapes with the same tileset
 * Dungeon will be rendered in one scene
-* Up to 5-6 enemy types each with it's own mechanic
+* Up to 5-6 enemy types each with its own mechanic
+
+### Ideas and mechanics to consider
+* Energy recharges automatically and is only used for abilities and special attacks (basically mana)
+* The energy generation of the robot allow it to use more skills
+* Each of your limbs will have its own health
 
 ## Reporting Bugs or Other Feedback
 If any bugs are encountered or if you have any feedback please report them on the roguelike-prototype depository's [issue tracker](https://github.com/Daleran-Games/rougelike-prototype/issues).

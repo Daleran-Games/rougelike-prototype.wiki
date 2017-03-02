@@ -1,7 +1,7 @@
 ## Vision
 
 ### Vision Statement
-A science fiction roguelike where you play a robot that builds itself from scavenged components in an immersive setting.
+A roguelike where you play a robot that builds itself from scavenged components in a randomly generated sci-fi fantasy world.
 
 ### Gameplay and Combat
 The gameplay is designed to feel tactical and strategic where the player has time to pause and think about their actions before carrying them out. It is also designed to implement basic survival features that will allow the player to make the decision on whether to fight or flee from enemies depending on the situation. The slow down mechanic in V4 is the primary mechanic that allows a twitch based twin stick game feel more tactical. The player should master how to use their skills and equipment to position for the best attacks instead of responding with quick reflexes.

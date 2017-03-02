@@ -1,4 +1,3 @@
-# Roguelike Prototype  
 ## Vision
 
 ### Vision Statement

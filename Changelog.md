@@ -15,6 +15,7 @@
 * Disabled zoom feature (will be replaced by a look feature later)
 * Fixed issue when attacking too quickly the hit would not register
 * Fixed issue where attempting to move and attack would stop the attack dash
+* Fixed player blinking on repair
 
 ## v4 Zelda Style
 

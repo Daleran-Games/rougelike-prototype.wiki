@@ -16,6 +16,7 @@
 * Fixed issue when attacking too quickly the hit would not register
 * Fixed issue where attempting to move and attack would stop the attack dash
 * Fixed player blinking on repair
+* The road algorithm now will no longer draw next to the exit and also shouldn't crash the map generator
 
 ## v4 Zelda Style
 

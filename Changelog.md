@@ -1,9 +1,6 @@
 # v4 Zelda Style Prototype
 ## v4-1 Small improvement and bug fixes
 
-### Gameplay Changes
-
-
 ### Visual / Audio Changes
 * Camera is now pixel perfect for most common resolutions
 * Add software cursor 
